@@ -7,9 +7,11 @@
 One executive workspace for acquisition, activation, retention, revenue, and experimentation—backed by a reproducible DuckDB + Python analytics pipeline.
 
 <p>
+  <a href="https://northstar-growth-analytics.vercel.app">🚀 Open the live dashboard</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/anushkaaa26/growth-analytics/releases/download/v1.0.0/growth-command-center-demo.webm">▶ Watch the 24-second walkthrough</a>
   &nbsp;·&nbsp;
-  <strong>Live demo: deploying to Vercel</strong>
+  <a href="https://github.com/anushkaaa26/growth-analytics">Source on GitHub</a>
 </p>
 
 <p>
