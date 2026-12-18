@@ -1,0 +1,3000 @@
+{
+  "generatedAt": "2026-12-18T17:58:38+05:30",
+  "dataset": {
+    "users": 12000,
+    "events": 63662,
+    "dateStart": "2025-07-01",
+    "dateEnd": "2025-12-31",
+    "deduplicatedRows": 45
+  },
+  "segments": {
+    "All": {
+      "label": "All Users",
+      "funnel": {
+        "signups": 12000,
+        "activated": 9127,
+        "trials": 4660,
+        "paid": 2853,
+        "activationRate": 0.7605833333333333,
+        "trialRate": 0.3883333333333333,
+        "trialToPaidRate": 0.6122317596566523,
+        "revenueMonthly": 54207.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 1924,
+          "M0": 0.7443,
+          "M1": 0.5483,
+          "M2": 0.0005,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 2007,
+          "M0": 0.7349,
+          "M1": 0.5152,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 2114,
+          "M0": 0.7507,
+          "M1": 0.5544,
+          "M2": 0.0005,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 2091,
+          "M0": 0.7532,
+          "M1": 0.528,
+          "M2": 0.0014,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 1971,
+          "M0": 0.725,
+          "M1": 0.5358,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 1893,
+          "M0": 0.7496,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.743
+        },
+        {
+          "month": "M1",
+          "retention": 0.5363
+        },
+        {
+          "month": "M2",
+          "retention": 0.0006
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 6000,
+          "trials": 2173,
+          "trialRate": 0.3621666666666667,
+          "ciLow": 0.350097119795972,
+          "ciHigh": 0.3744125943021601,
+          "trialToPaidRate": 0.6281352235550709,
+          "matureTrialUsers": 1834,
+          "churn30dRate": 0.11439114391143912,
+          "maturePaidUsers": 1084
+        },
+        "treatment": {
+          "users": 6000,
+          "trials": 2487,
+          "trialRate": 0.4145,
+          "ciLow": 0.40209340479130684,
+          "ciHigh": 0.427016006735104,
+          "trialToPaidRate": 0.652636671504596,
+          "matureTrialUsers": 2067,
+          "churn30dRate": 0.10258418167580266,
+          "maturePaidUsers": 1277
+        },
+        "srm": {
+          "statistic": 0.0,
+          "pValue": 1.0,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 4.06858458219861e-09,
+          "relativeLift": 0.14450069028992174,
+          "absoluteLift": 0.05233333333333329,
+          "ciLow": 0.03490099704911398,
+          "ciHigh": 0.06972081119117869,
+          "power": 0.9999565797700183
+        },
+        "guardrails": {
+          "trialToPaidPass": true,
+          "trialToPaidCiLow": -0.005645703180579682,
+          "trialToPaidCiHigh": 0.05465598610773423,
+          "churn30dPass": true,
+          "churn30dCiLow": -0.03734758862209013,
+          "churn30dCiHigh": 0.01326219079320149,
+          "nonInferiorityMargin": 0.025,
+          "pass": true
+        },
+        "verdict": "SHIP"
+      }
+    },
+    "Organic": {
+      "label": "Organic",
+      "funnel": {
+        "signups": 3976,
+        "activated": 3014,
+        "trials": 1634,
+        "paid": 1000,
+        "activationRate": 0.7580482897384306,
+        "trialRate": 0.41096579476861167,
+        "trialToPaidRate": 0.6119951040391677,
+        "revenueMonthly": 19000.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 650,
+          "M0": 0.7492,
+          "M1": 0.5369,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 684,
+          "M0": 0.7471,
+          "M1": 0.5307,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 683,
+          "M0": 0.7584,
+          "M1": 0.5549,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 674,
+          "M0": 0.7685,
+          "M1": 0.5223,
+          "M2": 0.0015,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 659,
+          "M0": 0.7451,
+          "M1": 0.5205,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 626,
+          "M0": 0.7668,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7559
+        },
+        {
+          "month": "M1",
+          "retention": 0.5331
+        },
+        {
+          "month": "M2",
+          "retention": 0.0004
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 2004,
+          "trials": 764,
+          "trialRate": 0.3812375249500998,
+          "ciLow": 0.36021919233741,
+          "ciHigh": 0.4027102969861252,
+          "trialToPaidRate": 0.6179245283018868,
+          "matureTrialUsers": 636,
+          "churn30dRate": 0.1347708894878706,
+          "maturePaidUsers": 371
+        },
+        "treatment": {
+          "users": 1972,
+          "trials": 870,
+          "trialRate": 0.4411764705882353,
+          "ciLow": 0.4193970191952888,
+          "ciHigh": 0.46318465305159673,
+          "trialToPaidRate": 0.6561643835616439,
+          "matureTrialUsers": 730,
+          "churn30dRate": 0.10722100656455143,
+          "maturePaidUsers": 457
+        },
+        "srm": {
+          "statistic": 0.2575452716297787,
+          "pValue": 0.6118116237412319,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.00012266300400024332,
+          "relativeLift": 0.15722205112411447,
+          "absoluteLift": 0.059938945638135455,
+          "ciLow": 0.029354236355736987,
+          "ciHigh": 0.09037133629608855,
+          "power": 0.9701531708501013
+        },
+        "guardrails": {
+          "trialToPaidPass": true,
+          "trialToPaidCiLow": -0.012786555527240097,
+          "trialToPaidCiHigh": 0.08920973675058053,
+          "churn30dPass": true,
+          "churn30dCiLow": -0.0735553135564492,
+          "churn30dCiHigh": 0.016816039063328105,
+          "nonInferiorityMargin": 0.025,
+          "pass": true
+        },
+        "verdict": "SHIP"
+      }
+    },
+    "Paid Meta": {
+      "label": "Paid Meta",
+      "funnel": {
+        "signups": 3312,
+        "activated": 2537,
+        "trials": 1155,
+        "paid": 706,
+        "activationRate": 0.7660024154589372,
+        "trialRate": 0.348731884057971,
+        "trialToPaidRate": 0.6112554112554113,
+        "revenueMonthly": 13414.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 542,
+          "M0": 0.7251,
+          "M1": 0.5517,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 546,
+          "M0": 0.7381,
+          "M1": 0.5128,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 595,
+          "M0": 0.7529,
+          "M1": 0.5714,
+          "M2": 0.0017,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 579,
+          "M0": 0.7116,
+          "M1": 0.506,
+          "M2": 0.0017,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 535,
+          "M0": 0.714,
+          "M1": 0.5402,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 515,
+          "M0": 0.7359,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7296
+        },
+        {
+          "month": "M1",
+          "retention": 0.5364
+        },
+        {
+          "month": "M2",
+          "retention": 0.0009
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 1650,
+          "trials": 529,
+          "trialRate": 0.3206060606060606,
+          "ciLow": 0.2985258641895333,
+          "ciHigh": 0.34351963125829643,
+          "trialToPaidRate": 0.6321585903083701,
+          "matureTrialUsers": 454,
+          "churn30dRate": 0.1037037037037037,
+          "maturePaidUsers": 270
+        },
+        "treatment": {
+          "users": 1662,
+          "trials": 626,
+          "trialRate": 0.3766546329723225,
+          "ciLow": 0.35366889025552634,
+          "ciHigh": 0.4002092487300089,
+          "trialToPaidRate": 0.629277566539924,
+          "matureTrialUsers": 526,
+          "churn30dRate": 0.08598726114649681,
+          "maturePaidUsers": 314
+        },
+        "srm": {
+          "statistic": 0.043478260869565216,
+          "pValue": 0.8348273291852392,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.0007139588109666677,
+          "relativeLift": 0.17482068885507007,
+          "absoluteLift": 0.05604857236626187,
+          "ciLow": 0.02359281650882189,
+          "ciHigh": 0.08833409539570457,
+          "power": 0.923206444304192
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.06309538659091651,
+          "trialToPaidCiHigh": 0.05767901352234816,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.06730887181920006,
+          "churn30dCiHigh": 0.02994832297204271,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "YouTube": {
+      "label": "YouTube",
+      "funnel": {
+        "signups": 2777,
+        "activated": 2092,
+        "trials": 1024,
+        "paid": 611,
+        "activationRate": 0.7533309326611451,
+        "trialRate": 0.3687432481094707,
+        "trialToPaidRate": 0.5966796875,
+        "revenueMonthly": 11609.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 434,
+          "M0": 0.7327,
+          "M1": 0.5507,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 455,
+          "M0": 0.7033,
+          "M1": 0.5077,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 487,
+          "M0": 0.7433,
+          "M1": 0.5175,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 485,
+          "M0": 0.7691,
+          "M1": 0.5505,
+          "M2": 0.0021,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 465,
+          "M0": 0.7118,
+          "M1": 0.5441,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 451,
+          "M0": 0.7384,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7331
+        },
+        {
+          "month": "M1",
+          "retention": 0.5341
+        },
+        {
+          "month": "M2",
+          "retention": 0.0005
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 1394,
+          "trials": 476,
+          "trialRate": 0.34146341463414637,
+          "ciLow": 0.3170364190504096,
+          "ciHigh": 0.36676177050042935,
+          "trialToPaidRate": 0.605,
+          "matureTrialUsers": 400,
+          "churn30dRate": 0.08558558558558559,
+          "maturePaidUsers": 222
+        },
+        "treatment": {
+          "users": 1383,
+          "trials": 548,
+          "trialRate": 0.3962400578452639,
+          "ciLow": 0.370783640297661,
+          "ciHigh": 0.42227129170296474,
+          "trialToPaidRate": 0.6591422121896162,
+          "matureTrialUsers": 443,
+          "churn30dRate": 0.11764705882352941,
+          "maturePaidUsers": 272
+        },
+        "srm": {
+          "statistic": 0.043572200216060494,
+          "pValue": 0.8346515628321802,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.002776362934660292,
+          "relativeLift": 0.16041731226112987,
+          "absoluteLift": 0.054776643211117526,
+          "ciLow": 0.018887424720113843,
+          "ciHigh": 0.0904740275607055,
+          "power": 0.8492666014219213
+        },
+        "guardrails": {
+          "trialToPaidPass": true,
+          "trialToPaidCiLow": -0.010938453260182834,
+          "trialToPaidCiHigh": 0.11883679230004468,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.023146486420175694,
+          "churn30dCiHigh": 0.085145211051654,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Referral": {
+      "label": "Referral",
+      "funnel": {
+        "signups": 1935,
+        "activated": 1484,
+        "trials": 847,
+        "paid": 536,
+        "activationRate": 0.7669250645994832,
+        "trialRate": 0.4377260981912145,
+        "trialToPaidRate": 0.6328217237308147,
+        "revenueMonthly": 10184.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 298,
+          "M0": 0.7852,
+          "M1": 0.5638,
+          "M2": 0.0034,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 322,
+          "M0": 0.7484,
+          "M1": 0.4969,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 349,
+          "M0": 0.7421,
+          "M1": 0.5759,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 353,
+          "M0": 0.7705,
+          "M1": 0.5439,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 312,
+          "M0": 0.7212,
+          "M1": 0.5481,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 301,
+          "M0": 0.7542,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7536
+        },
+        {
+          "month": "M1",
+          "retention": 0.5457
+        },
+        {
+          "month": "M2",
+          "retention": 0.0008
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 952,
+          "trials": 404,
+          "trialRate": 0.42436974789915966,
+          "ciLow": 0.39333942870155325,
+          "ciHigh": 0.4560079723018876,
+          "trialToPaidRate": 0.6686046511627907,
+          "matureTrialUsers": 344,
+          "churn30dRate": 0.12217194570135746,
+          "maturePaidUsers": 221
+        },
+        "treatment": {
+          "users": 983,
+          "trials": 443,
+          "trialRate": 0.4506612410986775,
+          "ciLow": 0.41980928257813954,
+          "ciHigh": 0.48189731970028726,
+          "trialToPaidRate": 0.6711956521739131,
+          "matureTrialUsers": 368,
+          "churn30dRate": 0.09829059829059829,
+          "maturePaidUsers": 234
+        },
+        "srm": {
+          "statistic": 0.496640826873385,
+          "pValue": 0.4809798440267331,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.24383561698195932,
+          "relativeLift": 0.06195421169787374,
+          "absoluteLift": 0.026291493199517846,
+          "ciLow": -0.017899236460789475,
+          "ciHigh": 0.07032072571510099,
+          "power": 0.21439589531475378
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.06614607807969006,
+          "trialToPaidCiHigh": 0.07155080097254557,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.08297537168910976,
+          "churn30dCiHigh": 0.034175261418722465,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Mobile": {
+      "label": "Mobile",
+      "funnel": {
+        "signups": 6425,
+        "activated": 4894,
+        "trials": 2460,
+        "paid": 1484,
+        "activationRate": 0.7617120622568093,
+        "trialRate": 0.38287937743190664,
+        "trialToPaidRate": 0.6032520325203252,
+        "revenueMonthly": 28196.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 1024,
+          "M0": 0.7383,
+          "M1": 0.5488,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 1063,
+          "M0": 0.731,
+          "M1": 0.5325,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 1125,
+          "M0": 0.7591,
+          "M1": 0.5369,
+          "M2": 0.0009,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 1157,
+          "M0": 0.745,
+          "M1": 0.5333,
+          "M2": 0.0026,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 1043,
+          "M0": 0.7363,
+          "M1": 0.5436,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 1013,
+          "M0": 0.7463,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7427
+        },
+        {
+          "month": "M1",
+          "retention": 0.539
+        },
+        {
+          "month": "M2",
+          "retention": 0.0009
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 3253,
+          "trials": 1150,
+          "trialRate": 0.3535198278512143,
+          "ciLow": 0.33727316265416246,
+          "ciHigh": 0.37011204106248324,
+          "trialToPaidRate": 0.6195876288659794,
+          "matureTrialUsers": 970,
+          "churn30dRate": 0.0941385435168739,
+          "maturePaidUsers": 563
+        },
+        "treatment": {
+          "users": 3172,
+          "trials": 1310,
+          "trialRate": 0.4129886506935687,
+          "ciLow": 0.39596934751705987,
+          "ciHigh": 0.43021844958885175,
+          "trialToPaidRate": 0.6426618049225159,
+          "matureTrialUsers": 1097,
+          "churn30dRate": 0.11613876319758673,
+          "maturePaidUsers": 663
+        },
+        "srm": {
+          "statistic": 1.0211673151750973,
+          "pValue": 0.31224227866308774,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 9.447363671844239e-07,
+          "relativeLift": 0.1682192006140686,
+          "absoluteLift": 0.05946882284235444,
+          "ciLow": 0.035699973062398055,
+          "ciHigh": 0.083150463410461,
+          "power": 0.9983880070738008
+        },
+        "guardrails": {
+          "trialToPaidPass": true,
+          "trialToPaidCiLow": -0.018536854734307454,
+          "trialToPaidCiHigh": 0.06469917659488833,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.012917942990120806,
+          "churn30dCiHigh": 0.05619152813545818,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Web": {
+      "label": "Web",
+      "funnel": {
+        "signups": 4082,
+        "activated": 3075,
+        "trials": 1656,
+        "paid": 1018,
+        "activationRate": 0.7533072023517884,
+        "trialRate": 0.40568348848603625,
+        "trialToPaidRate": 0.6147342995169082,
+        "revenueMonthly": 19342.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 664,
+          "M0": 0.7515,
+          "M1": 0.5527,
+          "M2": 0.0015,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 687,
+          "M0": 0.7409,
+          "M1": 0.5051,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 726,
+          "M0": 0.7397,
+          "M1": 0.5634,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 664,
+          "M0": 0.75,
+          "M1": 0.5346,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 701,
+          "M0": 0.7019,
+          "M1": 0.5207,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 640,
+          "M0": 0.7516,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7392
+        },
+        {
+          "month": "M1",
+          "retention": 0.5353
+        },
+        {
+          "month": "M2",
+          "retention": 0.0004
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 2013,
+          "trials": 771,
+          "trialRate": 0.3830104321907601,
+          "ciLow": 0.3620164370049037,
+          "ciHigh": 0.4044500852197003,
+          "trialToPaidRate": 0.6242331288343558,
+          "matureTrialUsers": 652,
+          "churn30dRate": 0.12987012987012986,
+          "maturePaidUsers": 385
+        },
+        "treatment": {
+          "users": 2069,
+          "trials": 885,
+          "trialRate": 0.4277428709521508,
+          "ciLow": 0.40657771094106765,
+          "ciHigh": 0.4491758495989119,
+          "trialToPaidRate": 0.6565517241379311,
+          "matureTrialUsers": 725,
+          "churn30dRate": 0.0975609756097561,
+          "maturePaidUsers": 451
+        },
+        "srm": {
+          "statistic": 0.768250857422832,
+          "pValue": 0.3807587080617003,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.0036148566909925705,
+          "relativeLift": 0.11679169808907841,
+          "absoluteLift": 0.044732438761390714,
+          "ciLow": 0.014605661298540535,
+          "ciHigh": 0.07473444548654623,
+          "power": 0.8293142923980391
+        },
+        "guardrails": {
+          "trialToPaidPass": true,
+          "trialToPaidCiLow": -0.018354687865541328,
+          "trialToPaidCiHigh": 0.08293356813773212,
+          "churn30dPass": true,
+          "churn30dCiLow": -0.07668069163237634,
+          "churn30dCiHigh": 0.010711921156290653,
+          "nonInferiorityMargin": 0.025,
+          "pass": true
+        },
+        "verdict": "SHIP"
+      }
+    },
+    "Smart TV": {
+      "label": "Smart TV",
+      "funnel": {
+        "signups": 1493,
+        "activated": 1158,
+        "trials": 544,
+        "paid": 351,
+        "activationRate": 0.7756195579370395,
+        "trialRate": 0.3643670462156731,
+        "trialToPaidRate": 0.6452205882352942,
+        "revenueMonthly": 6669.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 236,
+          "M0": 0.75,
+          "M1": 0.5339,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 257,
+          "M0": 0.7354,
+          "M1": 0.4708,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 263,
+          "M0": 0.7452,
+          "M1": 0.6046,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 270,
+          "M0": 0.7963,
+          "M1": 0.4889,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 227,
+          "M0": 0.7445,
+          "M1": 0.5463,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 240,
+          "M0": 0.7583,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.755
+        },
+        {
+          "month": "M1",
+          "retention": 0.5289
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 734,
+          "trials": 252,
+          "trialRate": 0.34332425068119893,
+          "ciLow": 0.309869702749472,
+          "ciHigh": 0.3784102153136667,
+          "trialToPaidRate": 0.6792452830188679,
+          "matureTrialUsers": 212,
+          "churn30dRate": 0.15441176470588236,
+          "maturePaidUsers": 136
+        },
+        "treatment": {
+          "users": 759,
+          "trials": 292,
+          "trialRate": 0.3847167325428195,
+          "ciLow": 0.3507669615119022,
+          "ciHigh": 0.4198275729401985,
+          "trialToPaidRate": 0.6857142857142857,
+          "matureTrialUsers": 245,
+          "churn30dRate": 0.06134969325153374,
+          "maturePaidUsers": 163
+        },
+        "srm": {
+          "statistic": 0.4186202277294039,
+          "pValue": 0.5176263279063005,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.09662275224620917,
+          "relativeLift": 0.1205638162159901,
+          "absoluteLift": 0.04139248186162059,
+          "ciLow": -0.007429765805221762,
+          "ciHigh": 0.08988967653024482,
+          "power": 0.3831736600595762
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.07823400553634342,
+          "trialToPaidCiHigh": 0.0919556874525688,
+          "churn30dPass": true,
+          "churn30dCiLow": -0.16846031934709427,
+          "churn30dCiHigh": -0.0229986833511671,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    }
+  },
+  "slices": {
+    "Organic \u00b7 Mobile": {
+      "label": "Organic \u00b7 Mobile",
+      "funnel": {
+        "signups": 2128,
+        "activated": 1620,
+        "trials": 855,
+        "paid": 503,
+        "activationRate": 0.7612781954887218,
+        "trialRate": 0.4017857142857143,
+        "trialToPaidRate": 0.5883040935672514,
+        "revenueMonthly": 9557.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 348,
+          "M0": 0.7385,
+          "M1": 0.5402,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 361,
+          "M0": 0.7452,
+          "M1": 0.5651,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 347,
+          "M0": 0.755,
+          "M1": 0.5418,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 373,
+          "M0": 0.7426,
+          "M1": 0.5282,
+          "M2": 0.0027,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 371,
+          "M0": 0.7628,
+          "M1": 0.4933,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 328,
+          "M0": 0.7652,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7516
+        },
+        {
+          "month": "M1",
+          "retention": 0.5337
+        },
+        {
+          "month": "M2",
+          "retention": 0.0007
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 1093,
+          "trials": 402,
+          "trialRate": 0.3677950594693504,
+          "ciLow": 0.3397173410774976,
+          "ciHigh": 0.39679881841311093,
+          "trialToPaidRate": 0.6153846153846154,
+          "matureTrialUsers": 338,
+          "churn30dRate": 0.10714285714285714,
+          "maturePaidUsers": 196
+        },
+        "treatment": {
+          "users": 1035,
+          "trials": 453,
+          "trialRate": 0.43768115942028984,
+          "ciLow": 0.4077429197366096,
+          "ciHigh": 0.4680802880255811,
+          "trialToPaidRate": 0.6178010471204188,
+          "matureTrialUsers": 382,
+          "churn30dRate": 0.11403508771929824,
+          "maturePaidUsers": 228
+        },
+        "srm": {
+          "statistic": 1.580827067669173,
+          "pValue": 0.20864160129682988,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.0010136999171839597,
+          "relativeLift": 0.19001369961785275,
+          "absoluteLift": 0.06988609995093942,
+          "ciLow": 0.028202575289207,
+          "ciHigh": 0.11126804396101736,
+          "power": 0.9080062845238189
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.06827104406026356,
+          "trialToPaidCiHigh": 0.07338657670812256,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.05504909555358576,
+          "churn30dCiHigh": 0.06673197452791133,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Organic \u00b7 Web": {
+      "label": "Organic \u00b7 Web",
+      "funnel": {
+        "signups": 1346,
+        "activated": 1004,
+        "trials": 578,
+        "paid": 366,
+        "activationRate": 0.7459138187221397,
+        "trialRate": 0.4294205052005943,
+        "trialToPaidRate": 0.6332179930795848,
+        "revenueMonthly": 6954.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 215,
+          "M0": 0.7628,
+          "M1": 0.5302,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 247,
+          "M0": 0.7206,
+          "M1": 0.5061,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 247,
+          "M0": 0.7652,
+          "M1": 0.5628,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 220,
+          "M0": 0.7909,
+          "M1": 0.5409,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 211,
+          "M0": 0.7346,
+          "M1": 0.5308,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 206,
+          "M0": 0.767,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7569
+        },
+        {
+          "month": "M1",
+          "retention": 0.5342
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 661,
+          "trials": 275,
+          "trialRate": 0.41603630862329805,
+          "ciLow": 0.379051425919089,
+          "ciHigh": 0.45399147697554476,
+          "trialToPaidRate": 0.6157205240174672,
+          "matureTrialUsers": 229,
+          "churn30dRate": 0.16296296296296298,
+          "maturePaidUsers": 135
+        },
+        "treatment": {
+          "users": 685,
+          "trials": 303,
+          "trialRate": 0.44233576642335765,
+          "ciLow": 0.4055664569680549,
+          "ciHigh": 0.47974822758178465,
+          "trialToPaidRate": 0.6996047430830039,
+          "matureTrialUsers": 253,
+          "churn30dRate": 0.11515151515151516,
+          "maturePaidUsers": 165
+        },
+        "srm": {
+          "statistic": 0.4279346210995542,
+          "pValue": 0.5130041422810252,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.32982062448776406,
+          "relativeLift": 0.0632143331121433,
+          "absoluteLift": 0.0262994578000596,
+          "ciLow": -0.026545380381802666,
+          "ciHigh": 0.0789071929592062,
+          "power": 0.16390784577536419
+        },
+        "guardrails": {
+          "trialToPaidPass": true,
+          "trialToPaidCiLow": -0.0007828274970357596,
+          "trialToPaidCiHigh": 0.16740317804745392,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.12979576983992105,
+          "churn30dCiHigh": 0.030404129238121774,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Organic \u00b7 Smart TV": {
+      "label": "Organic \u00b7 Smart TV",
+      "funnel": {
+        "signups": 502,
+        "activated": 390,
+        "trials": 201,
+        "paid": 131,
+        "activationRate": 0.7768924302788844,
+        "trialRate": 0.40039840637450197,
+        "trialToPaidRate": 0.6517412935323383,
+        "revenueMonthly": 2489.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 87,
+          "M0": 0.7586,
+          "M1": 0.5402,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 76,
+          "M0": 0.8421,
+          "M1": 0.4474,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 89,
+          "M0": 0.7528,
+          "M1": 0.5843,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 81,
+          "M0": 0.8272,
+          "M1": 0.4444,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 77,
+          "M0": 0.6883,
+          "M1": 0.6234,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 92,
+          "M0": 0.7717,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7735
+        },
+        {
+          "month": "M1",
+          "retention": 0.5279
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 250,
+          "trials": 87,
+          "trialRate": 0.348,
+          "ciLow": 0.2916574757317542,
+          "ciHigh": 0.4089430473148608,
+          "trialToPaidRate": 0.6376811594202898,
+          "matureTrialUsers": 69,
+          "churn30dRate": 0.175,
+          "maturePaidUsers": 40
+        },
+        "treatment": {
+          "users": 252,
+          "trials": 114,
+          "trialRate": 0.4523809523809524,
+          "ciLow": 0.39210240387412565,
+          "ciHigh": 0.5140895006333439,
+          "trialToPaidRate": 0.6947368421052632,
+          "matureTrialUsers": 95,
+          "churn30dRate": 0.0625,
+          "maturePaidUsers": 64
+        },
+        "srm": {
+          "statistic": 0.00796812749003984,
+          "pValue": 0.9288718107806352,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.017009436248453885,
+          "relativeLift": 0.299945265462507,
+          "absoluteLift": 0.10438095238095241,
+          "ciLow": 0.018663052114373135,
+          "ciHigh": 0.18794185812242697,
+          "power": 0.6670833881772348
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.08584129788462297,
+          "trialToPaidCiHigh": 0.20153554727434664,
+          "churn30dPass": true,
+          "churn30dCiLow": -0.26189483198013164,
+          "churn30dCiHigh": 0.011258343523380163,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Paid Meta \u00b7 Mobile": {
+      "label": "Paid Meta \u00b7 Mobile",
+      "funnel": {
+        "signups": 1781,
+        "activated": 1358,
+        "trials": 620,
+        "paid": 385,
+        "activationRate": 0.7624929814710837,
+        "trialRate": 0.3481190342504211,
+        "trialToPaidRate": 0.6209677419354839,
+        "revenueMonthly": 7315.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 299,
+          "M0": 0.6957,
+          "M1": 0.5552,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 285,
+          "M0": 0.7298,
+          "M1": 0.5333,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 326,
+          "M0": 0.773,
+          "M1": 0.5521,
+          "M2": 0.0031,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 316,
+          "M0": 0.7152,
+          "M1": 0.4905,
+          "M2": 0.0032,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 291,
+          "M0": 0.7148,
+          "M1": 0.5567,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 264,
+          "M0": 0.7273,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.726
+        },
+        {
+          "month": "M1",
+          "retention": 0.5376
+        },
+        {
+          "month": "M2",
+          "retention": 0.0016
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 891,
+          "trials": 282,
+          "trialRate": 0.3164983164983165,
+          "ciLow": 0.28680181416350164,
+          "ciHigh": 0.3477703250946064,
+          "trialToPaidRate": 0.639344262295082,
+          "matureTrialUsers": 244,
+          "churn30dRate": 0.0896551724137931,
+          "maturePaidUsers": 145
+        },
+        "treatment": {
+          "users": 890,
+          "trials": 338,
+          "trialRate": 0.3797752808988764,
+          "ciLow": 0.3484710316156938,
+          "ciHigh": 0.41211290875965556,
+          "trialToPaidRate": 0.6341463414634146,
+          "matureTrialUsers": 287,
+          "churn30dRate": 0.10465116279069768,
+          "maturePaidUsers": 172
+        },
+        "srm": {
+          "statistic": 0.0005614823133071309,
+          "pValue": 0.9810954013400615,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.005065358610747005,
+          "relativeLift": 0.19992828113793926,
+          "absoluteLift": 0.06327696440055991,
+          "ciLow": 0.01902886223978844,
+          "ciHigh": 0.10718145650084396,
+          "power": 0.8010984191020307
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.08638762029481512,
+          "trialToPaidCiHigh": 0.07675358117692081,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.053771682110069455,
+          "churn30dCiHigh": 0.08075991219279176,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Paid Meta \u00b7 Web": {
+      "label": "Paid Meta \u00b7 Web",
+      "funnel": {
+        "signups": 1127,
+        "activated": 872,
+        "trials": 409,
+        "paid": 243,
+        "activationRate": 0.7737355811889973,
+        "trialRate": 0.3629103815439219,
+        "trialToPaidRate": 0.5941320293398533,
+        "revenueMonthly": 4617.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 176,
+          "M0": 0.767,
+          "M1": 0.5341,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 189,
+          "M0": 0.7513,
+          "M1": 0.4868,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 207,
+          "M0": 0.7295,
+          "M1": 0.5894,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 189,
+          "M0": 0.7037,
+          "M1": 0.5185,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 182,
+          "M0": 0.6978,
+          "M1": 0.5275,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 184,
+          "M0": 0.7609,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.735
+        },
+        {
+          "month": "M1",
+          "retention": 0.5312
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 561,
+          "trials": 186,
+          "trialRate": 0.3315508021390374,
+          "ciLow": 0.29385607443080636,
+          "ciHigh": 0.3715367591713797,
+          "trialToPaidRate": 0.6329113924050633,
+          "matureTrialUsers": 158,
+          "churn30dRate": 0.08421052631578947,
+          "maturePaidUsers": 95
+        },
+        "treatment": {
+          "users": 566,
+          "trials": 223,
+          "trialRate": 0.39399293286219084,
+          "ciLow": 0.35458181940761274,
+          "ciHigh": 0.43483329221247896,
+          "trialToPaidRate": 0.5978260869565217,
+          "matureTrialUsers": 184,
+          "churn30dRate": 0.0673076923076923,
+          "maturePaidUsers": 104
+        },
+        "srm": {
+          "statistic": 0.022182786157941437,
+          "pValue": 0.8816018716604624,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.029276461158444095,
+          "relativeLift": 0.18833352331015618,
+          "absoluteLift": 0.06244213072315341,
+          "ciLow": 0.006298452329927803,
+          "ciHigh": 0.11801935131629165,
+          "power": 0.5878100066972968
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.13643232285142998,
+          "trialToPaidCiHigh": 0.0681029079123787,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.09778836975697144,
+          "churn30dCiHigh": 0.060033432226494335,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Paid Meta \u00b7 Smart TV": {
+      "label": "Paid Meta \u00b7 Smart TV",
+      "funnel": {
+        "signups": 404,
+        "activated": 307,
+        "trials": 126,
+        "paid": 78,
+        "activationRate": 0.7599009900990099,
+        "trialRate": 0.3118811881188119,
+        "trialToPaidRate": 0.6190476190476191,
+        "revenueMonthly": 1482.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 67,
+          "M0": 0.7463,
+          "M1": 0.5821,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 72,
+          "M0": 0.7361,
+          "M1": 0.5,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 62,
+          "M0": 0.7258,
+          "M1": 0.6129,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 74,
+          "M0": 0.7162,
+          "M1": 0.5405,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 62,
+          "M0": 0.7581,
+          "M1": 0.5,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 67,
+          "M0": 0.7015,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7307
+        },
+        {
+          "month": "M1",
+          "retention": 0.5471
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 198,
+          "trials": 61,
+          "trialRate": 0.30808080808080807,
+          "ciLow": 0.2479341367599413,
+          "ciHigh": 0.37553271467857,
+          "trialToPaidRate": 0.5961538461538461,
+          "matureTrialUsers": 52,
+          "churn30dRate": 0.23333333333333334,
+          "maturePaidUsers": 30
+        },
+        "treatment": {
+          "users": 206,
+          "trials": 65,
+          "trialRate": 0.3155339805825243,
+          "ciLow": 0.25594189342702844,
+          "ciHigh": 0.3818799153465148,
+          "trialToPaidRate": 0.7090909090909091,
+          "matureTrialUsers": 55,
+          "churn30dRate": 0.05263157894736842,
+          "maturePaidUsers": 38
+        },
+        "srm": {
+          "statistic": 0.15841584158415842,
+          "pValue": 0.6906192201976447,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.8715771771727947,
+          "relativeLift": 0.02419226484163639,
+          "absoluteLift": 0.007453172501716232,
+          "ciLow": -0.08255225264155731,
+          "ciHigh": 0.09700430387752888,
+          "power": 0.052999404782759635
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.06587717184995939,
+          "trialToPaidCiHigh": 0.28324257106896195,
+          "churn30dPass": true,
+          "churn30dCiLow": -0.3607247068600413,
+          "churn30dCiHigh": -0.014049657183531739,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "YouTube \u00b7 Mobile": {
+      "label": "YouTube \u00b7 Mobile",
+      "funnel": {
+        "signups": 1517,
+        "activated": 1142,
+        "trials": 557,
+        "paid": 325,
+        "activationRate": 0.7528015820698748,
+        "trialRate": 0.3671720500988794,
+        "trialToPaidRate": 0.5834829443447038,
+        "revenueMonthly": 6175.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 231,
+          "M0": 0.7532,
+          "M1": 0.5281,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 249,
+          "M0": 0.6948,
+          "M1": 0.498,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 271,
+          "M0": 0.7454,
+          "M1": 0.4945,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 275,
+          "M0": 0.7855,
+          "M1": 0.5818,
+          "M2": 0.0036,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 229,
+          "M0": 0.738,
+          "M1": 0.5721,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 262,
+          "M0": 0.7366,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7423
+        },
+        {
+          "month": "M1",
+          "retention": 0.5349
+        },
+        {
+          "month": "M2",
+          "retention": 0.0009
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 771,
+          "trials": 267,
+          "trialRate": 0.3463035019455253,
+          "ciLow": 0.3135557917716388,
+          "ciHigh": 0.3805751852146559,
+          "trialToPaidRate": 0.5919282511210763,
+          "matureTrialUsers": 223,
+          "churn30dRate": 0.09016393442622951,
+          "maturePaidUsers": 122
+        },
+        "treatment": {
+          "users": 746,
+          "trials": 290,
+          "trialRate": 0.38873994638069703,
+          "ciLow": 0.3544148783697623,
+          "ciHigh": 0.42420499114095406,
+          "trialToPaidRate": 0.635593220338983,
+          "matureTrialUsers": 236,
+          "churn30dRate": 0.15441176470588236,
+          "maturePaidUsers": 136
+        },
+        "srm": {
+          "statistic": 0.4119973632168754,
+          "pValue": 0.5209574597210864,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.0864893360718462,
+          "relativeLift": 0.12254119348133874,
+          "absoluteLift": 0.04243644443517175,
+          "ciLow": -0.006068798251108051,
+          "ciHigh": 0.09070840235568606,
+          "power": 0.40318781622361144
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.04510453566208081,
+          "trialToPaidCiHigh": 0.1316932079534855,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.017749605375353764,
+          "churn30dCiHigh": 0.14452769035280372,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "YouTube \u00b7 Web": {
+      "label": "YouTube \u00b7 Web",
+      "funnel": {
+        "signups": 909,
+        "activated": 669,
+        "trials": 349,
+        "paid": 208,
+        "activationRate": 0.735973597359736,
+        "trialRate": 0.38393839383938394,
+        "trialToPaidRate": 0.5959885386819485,
+        "revenueMonthly": 3952.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 154,
+          "M0": 0.6948,
+          "M1": 0.5844,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 142,
+          "M0": 0.7324,
+          "M1": 0.5282,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 151,
+          "M0": 0.7417,
+          "M1": 0.5364,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 139,
+          "M0": 0.7338,
+          "M1": 0.518,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 179,
+          "M0": 0.6592,
+          "M1": 0.5251,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 144,
+          "M0": 0.7292,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7152
+        },
+        {
+          "month": "M1",
+          "retention": 0.5384
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 453,
+          "trials": 159,
+          "trialRate": 0.3509933774834437,
+          "ciLow": 0.3084621508114624,
+          "ciHigh": 0.3960305185962278,
+          "trialToPaidRate": 0.5789473684210527,
+          "matureTrialUsers": 133,
+          "churn30dRate": 0.08823529411764706,
+          "maturePaidUsers": 68
+        },
+        "treatment": {
+          "users": 456,
+          "trials": 190,
+          "trialRate": 0.4166666666666667,
+          "ciLow": 0.3722968629352626,
+          "ciHigh": 0.4624287831713128,
+          "trialToPaidRate": 0.6644736842105263,
+          "matureTrialUsers": 152,
+          "churn30dRate": 0.08247422680412371,
+          "maturePaidUsers": 97
+        },
+        "srm": {
+          "statistic": 0.009900990099009901,
+          "pValue": 0.9207383352044227,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.04178909509478999,
+          "relativeLift": 0.18710691823899372,
+          "absoluteLift": 0.06567328918322296,
+          "ciLow": 0.0024512711612067334,
+          "ciHigh": 0.12814789641854907,
+          "power": 0.5309491177902769
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.026797527227017406,
+          "trialToPaidCiHigh": 0.19573631529064284,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.10538640245919362,
+          "churn30dCiHigh": 0.08023103702324663,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "YouTube \u00b7 Smart TV": {
+      "label": "YouTube \u00b7 Smart TV",
+      "funnel": {
+        "signups": 351,
+        "activated": 281,
+        "trials": 118,
+        "paid": 78,
+        "activationRate": 0.8005698005698005,
+        "trialRate": 0.33618233618233617,
+        "trialToPaidRate": 0.6610169491525424,
+        "revenueMonthly": 1482.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 49,
+          "M0": 0.7551,
+          "M1": 0.551,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 64,
+          "M0": 0.6719,
+          "M1": 0.5,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 65,
+          "M0": 0.7385,
+          "M1": 0.5692,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 71,
+          "M0": 0.7746,
+          "M1": 0.493,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 57,
+          "M0": 0.7719,
+          "M1": 0.4912,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 45,
+          "M0": 0.7778,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7483
+        },
+        {
+          "month": "M1",
+          "retention": 0.5209
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 170,
+          "trials": 50,
+          "trialRate": 0.29411764705882354,
+          "ciLow": 0.2307818531000283,
+          "ciHigh": 0.366552404936771,
+          "trialToPaidRate": 0.75,
+          "matureTrialUsers": 44,
+          "churn30dRate": 0.0625,
+          "maturePaidUsers": 32
+        },
+        "treatment": {
+          "users": 181,
+          "trials": 68,
+          "trialRate": 0.3756906077348066,
+          "ciLow": 0.3084089078155917,
+          "ciHigh": 0.448139215710893,
+          "trialToPaidRate": 0.7454545454545455,
+          "matureTrialUsers": 55,
+          "churn30dRate": 0.07692307692307693,
+          "maturePaidUsers": 39
+        },
+        "srm": {
+          "statistic": 0.34472934472934474,
+          "pValue": 0.5571119925284614,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.10593089138475317,
+          "relativeLift": 0.2773480662983425,
+          "absoluteLift": 0.08157296067598307,
+          "ciLow": -0.017288666322848742,
+          "ciHigh": 0.17780301624109024,
+          "power": 0.36750898275957433
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.16999961683668002,
+          "trialToPaidCiHigh": 0.16909394945447456,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.1334104244273208,
+          "churn30dCiHigh": 0.14855231141126057,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Referral \u00b7 Mobile": {
+      "label": "Referral \u00b7 Mobile",
+      "funnel": {
+        "signups": 999,
+        "activated": 774,
+        "trials": 428,
+        "paid": 271,
+        "activationRate": 0.7747747747747747,
+        "trialRate": 0.42842842842842843,
+        "trialToPaidRate": 0.633177570093458,
+        "revenueMonthly": 5149.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 146,
+          "M0": 0.8014,
+          "M1": 0.589,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 168,
+          "M0": 0.756,
+          "M1": 0.5119,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 181,
+          "M0": 0.7624,
+          "M1": 0.5635,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 193,
+          "M0": 0.7409,
+          "M1": 0.544,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 152,
+          "M0": 0.7105,
+          "M1": 0.5987,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 159,
+          "M0": 0.7547,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7543
+        },
+        {
+          "month": "M1",
+          "retention": 0.5614
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 498,
+          "trials": 199,
+          "trialRate": 0.39959839357429716,
+          "ciLow": 0.3575054330064711,
+          "ciHigh": 0.44322844769960745,
+          "trialToPaidRate": 0.6363636363636364,
+          "matureTrialUsers": 165,
+          "churn30dRate": 0.08,
+          "maturePaidUsers": 100
+        },
+        "treatment": {
+          "users": 501,
+          "trials": 229,
+          "trialRate": 0.45708582834331335,
+          "ciLow": 0.41395661609753226,
+          "ciHigh": 0.500868128881916,
+          "trialToPaidRate": 0.7135416666666666,
+          "matureTrialUsers": 192,
+          "churn30dRate": 0.09448818897637795,
+          "maturePaidUsers": 127
+        },
+        "srm": {
+          "statistic": 0.009009009009009009,
+          "pValue": 0.9243817069312107,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.06637229278575477,
+          "relativeLift": 0.1438630277134174,
+          "absoluteLift": 0.05748743476901619,
+          "ciLow": -0.0038616530149039527,
+          "ciHigh": 0.11822216264209624,
+          "power": 0.4511595256367971
+        },
+        "guardrails": {
+          "trialToPaidPass": true,
+          "trialToPaidCiLow": -0.019824691113285123,
+          "trialToPaidCiHigh": 0.1733425494570835,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.06592464118374614,
+          "churn30dCiHigh": 0.08889155126301096,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Referral \u00b7 Web": {
+      "label": "Referral \u00b7 Web",
+      "funnel": {
+        "signups": 700,
+        "activated": 530,
+        "trials": 320,
+        "paid": 201,
+        "activationRate": 0.7571428571428571,
+        "trialRate": 0.45714285714285713,
+        "trialToPaidRate": 0.628125,
+        "revenueMonthly": 3819.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 119,
+          "M0": 0.7815,
+          "M1": 0.5798,
+          "M2": 0.0084,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 109,
+          "M0": 0.7798,
+          "M1": 0.5046,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 121,
+          "M0": 0.7025,
+          "M1": 0.5537,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 116,
+          "M0": 0.7672,
+          "M1": 0.569,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 129,
+          "M0": 0.7132,
+          "M1": 0.4884,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 106,
+          "M0": 0.7358,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7467
+        },
+        {
+          "month": "M1",
+          "retention": 0.5391
+        },
+        {
+          "month": "M2",
+          "retention": 0.0021
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 338,
+          "trials": 151,
+          "trialRate": 0.4467455621301775,
+          "ciLow": 0.39463846744559333,
+          "ciHigh": 0.5000495551125976,
+          "trialToPaidRate": 0.6742424242424242,
+          "matureTrialUsers": 132,
+          "churn30dRate": 0.16091954022988506,
+          "maturePaidUsers": 87
+        },
+        "treatment": {
+          "users": 362,
+          "trials": 169,
+          "trialRate": 0.46685082872928174,
+          "ciLow": 0.41607487004920796,
+          "ciHigh": 0.5183229423874549,
+          "trialToPaidRate": 0.6470588235294118,
+          "matureTrialUsers": 136,
+          "churn30dRate": 0.11764705882352941,
+          "maturePaidUsers": 85
+        },
+        "srm": {
+          "statistic": 0.8228571428571428,
+          "pValue": 0.3643461266335529,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.5936277600517963,
+          "relativeLift": 0.04500384179137229,
+          "absoluteLift": 0.02010526659910422,
+          "ciLow": -0.05351207950730234,
+          "ciHigh": 0.09334820346613679,
+          "power": 0.08321203103379712
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.13866638578622692,
+          "trialToPaidCiHigh": 0.08552509126533324,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.14853491798724958,
+          "churn30dCiHigh": 0.06271010151186011,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    },
+    "Referral \u00b7 Smart TV": {
+      "label": "Referral \u00b7 Smart TV",
+      "funnel": {
+        "signups": 236,
+        "activated": 180,
+        "trials": 99,
+        "paid": 64,
+        "activationRate": 0.7627118644067796,
+        "trialRate": 0.4194915254237288,
+        "trialToPaidRate": 0.6464646464646465,
+        "revenueMonthly": 1216.0
+      },
+      "cohorts": [
+        {
+          "cohort": "Jul 25",
+          "users": 33,
+          "M0": 0.7273,
+          "M1": 0.3939,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": 0.0
+        },
+        {
+          "cohort": "Aug 25",
+          "users": 45,
+          "M0": 0.6444,
+          "M1": 0.4222,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": 0.0,
+          "M5": null
+        },
+        {
+          "cohort": "Sep 25",
+          "users": 47,
+          "M0": 0.766,
+          "M1": 0.6809,
+          "M2": 0.0,
+          "M3": 0.0,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Oct 25",
+          "users": 44,
+          "M0": 0.9091,
+          "M1": 0.4773,
+          "M2": 0.0,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Nov 25",
+          "users": 31,
+          "M0": 0.8065,
+          "M1": 0.5484,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        },
+        {
+          "cohort": "Dec 25",
+          "users": 36,
+          "M0": 0.8056,
+          "M1": null,
+          "M2": null,
+          "M3": null,
+          "M4": null,
+          "M5": null
+        }
+      ],
+      "retentionCurve": [
+        {
+          "month": "M0",
+          "retention": 0.7765
+        },
+        {
+          "month": "M1",
+          "retention": 0.5045
+        },
+        {
+          "month": "M2",
+          "retention": 0.0
+        },
+        {
+          "month": "M3",
+          "retention": 0.0
+        },
+        {
+          "month": "M4",
+          "retention": 0.0
+        },
+        {
+          "month": "M5",
+          "retention": 0.0
+        }
+      ],
+      "experiment": {
+        "control": {
+          "users": 116,
+          "trials": 54,
+          "trialRate": 0.46551724137931033,
+          "ciLow": 0.3773100077976551,
+          "ciHigh": 0.5559351305816302,
+          "trialToPaidRate": 0.7659574468085106,
+          "matureTrialUsers": 47,
+          "churn30dRate": 0.14705882352941177,
+          "maturePaidUsers": 34
+        },
+        "treatment": {
+          "users": 120,
+          "trials": 45,
+          "trialRate": 0.375,
+          "ciLow": 0.293524297864468,
+          "ciHigh": 0.464230493740208,
+          "trialToPaidRate": 0.55,
+          "matureTrialUsers": 40,
+          "churn30dRate": 0.045454545454545456,
+          "maturePaidUsers": 22
+        },
+        "srm": {
+          "statistic": 0.06779661016949153,
+          "pValue": 0.7945723486232792,
+          "pass": true
+        },
+        "trialTest": {
+          "pValue": 0.15891378783380716,
+          "relativeLift": -0.19444444444444442,
+          "absoluteLift": -0.09051724137931033,
+          "ciLow": -0.21222872286844896,
+          "ciHigh": 0.034952265152157214,
+          "power": 0.2917242832266265
+        },
+        "guardrails": {
+          "trialToPaidPass": false,
+          "trialToPaidCiLow": -0.3965718645531453,
+          "trialToPaidCiHigh": -0.01712820186551814,
+          "churn30dPass": false,
+          "churn30dCiLow": -0.26029262850930057,
+          "churn30dCiHigh": 0.0896601260363571,
+          "nonInferiorityMargin": 0.025,
+          "pass": false
+        },
+        "verdict": "HOLD"
+      }
+    }
+  },
+  "sql": {
+    "cleaning": "CREATE OR REPLACE TABLE cleaned_events AS\nSELECT\n    event_id,\n    user_id,\n    event_type,\n    CAST(event_time AS TIMESTAMP) AS event_time,\n    channel,\n    device,\n    experiment_group\nFROM raw_events\nQUALIFY ROW_NUMBER() OVER (PARTITION BY event_id ORDER BY event_time) = 1;\n\nCREATE OR REPLACE TABLE user_metrics AS\nSELECT\n    user_id,\n    channel,\n    device,\n    experiment_group,\n    CAST(MIN(event_time) FILTER (WHERE event_type = 'signup') AS DATE) AS signup_date,\n    MIN(event_time) FILTER (WHERE event_type = 'trial_start') AS trial_time,\n    MIN(event_time) FILTER (WHERE event_type = 'subscription_paid') AS paid_time,\n    MIN(event_time) FILTER (WHERE event_type = 'churn') AS churn_time,\n    COUNT(*) FILTER (WHERE event_type = 'video_play') AS video_plays,\n    BOOL_OR(event_type = 'video_play') AS activated,\n    BOOL_OR(event_type = 'trial_start') AS trial_started,\n    BOOL_OR(\n        event_type = 'trial_start'\n        AND event_time <= (\n            SELECT MAX(observed_event.event_time) - INTERVAL 30 DAY\n            FROM cleaned_events AS observed_event\n        )\n    ) AS trial_mature_30d,\n    BOOL_OR(\n        event_type = 'subscription_paid'\n        AND event_time <= (\n            SELECT MIN(trial_event.event_time) + INTERVAL 30 DAY\n            FROM cleaned_events AS trial_event\n            WHERE trial_event.user_id = cleaned_events.user_id\n              AND trial_event.event_type = 'trial_start'\n        )\n    ) AS paid_within_30d,\n    BOOL_OR(event_type = 'subscription_paid') AS paid,\n    BOOL_OR(\n        event_type = 'subscription_paid'\n        AND event_time <= (\n            SELECT MAX(observed_event.event_time) - INTERVAL 30 DAY\n            FROM cleaned_events AS observed_event\n        )\n    ) AS paid_mature_30d,\n    BOOL_OR(\n        event_type = 'churn'\n        AND event_time <= (\n            SELECT MIN(paid_event.event_time) + INTERVAL 30 DAY\n            FROM cleaned_events AS paid_event\n            WHERE paid_event.user_id = cleaned_events.user_id\n              AND paid_event.event_type = 'subscription_paid'\n        )\n    ) AS churned_30d\nFROM cleaned_events\nGROUP BY user_id, channel, device, experiment_group\nHAVING COUNT(*) FILTER (WHERE event_type = 'signup') > 0;",
+    "funnel": "CREATE OR REPLACE TABLE funnel_metrics AS\nWITH base AS (\n    SELECT\n        'All' AS segment_type,\n        'All Users' AS segment,\n        COUNT(*) AS signups,\n        COUNT(*) FILTER (WHERE activated) AS activated,\n        COUNT(*) FILTER (WHERE trial_started) AS trials,\n        COUNT(*) FILTER (WHERE paid) AS paid\n    FROM user_metrics\n    UNION ALL\n    SELECT 'Channel', channel, COUNT(*),\n        COUNT(*) FILTER (WHERE activated),\n        COUNT(*) FILTER (WHERE trial_started),\n        COUNT(*) FILTER (WHERE paid)\n    FROM user_metrics GROUP BY channel\n    UNION ALL\n    SELECT 'Device', device, COUNT(*),\n        COUNT(*) FILTER (WHERE activated),\n        COUNT(*) FILTER (WHERE trial_started),\n        COUNT(*) FILTER (WHERE paid)\n    FROM user_metrics GROUP BY device\n    UNION ALL\n    SELECT 'Channel \u00d7 Device', channel || ' \u00b7 ' || device, COUNT(*),\n        COUNT(*) FILTER (WHERE activated),\n        COUNT(*) FILTER (WHERE trial_started),\n        COUNT(*) FILTER (WHERE paid)\n    FROM user_metrics GROUP BY channel, device\n)\nSELECT *,\n    activated::DOUBLE / NULLIF(signups, 0) AS activation_rate,\n    trials::DOUBLE / NULLIF(signups, 0) AS trial_rate,\n    paid::DOUBLE / NULLIF(trials, 0) AS trial_to_paid_rate\nFROM base;",
+    "cohorts": "CREATE OR REPLACE TABLE cohort_retention AS\nWITH cohort_users AS (\n    SELECT\n        user_id,\n        channel,\n        device,\n        DATE_TRUNC('month', signup_date)::DATE AS cohort_month\n    FROM user_metrics\n),\nactivity AS (\n    SELECT DISTINCT\n        user_id,\n        DATE_TRUNC('month', event_time)::DATE AS activity_month\n    FROM cleaned_events\n    WHERE event_type IN ('video_play', 'trial_start', 'subscription_paid')\n),\ncohort_activity AS (\n    SELECT\n        c.user_id,\n        c.channel,\n        c.device,\n        c.cohort_month,\n        DATE_DIFF('month', c.cohort_month, a.activity_month) AS month_number\n    FROM cohort_users c\n    JOIN activity a ON a.user_id = c.user_id\n    WHERE a.activity_month >= c.cohort_month\n      AND DATE_DIFF('month', c.cohort_month, a.activity_month) BETWEEN 0 AND 5\n),\nsegments AS (\n    SELECT 'All' AS segment_type, 'All Users' AS segment, user_id, cohort_month, month_number FROM cohort_activity\n    UNION ALL\n    SELECT 'Channel', channel, user_id, cohort_month, month_number FROM cohort_activity\n    UNION ALL\n    SELECT 'Device', device, user_id, cohort_month, month_number FROM cohort_activity\n    UNION ALL\n    SELECT 'Channel \u00d7 Device', channel || ' \u00b7 ' || device, user_id, cohort_month, month_number FROM cohort_activity\n),\ncohort_sizes AS (\n    SELECT 'All' AS segment_type, 'All Users' AS segment, cohort_month, COUNT(*) AS cohort_size\n    FROM cohort_users GROUP BY cohort_month\n    UNION ALL\n    SELECT 'Channel', channel, cohort_month, COUNT(*)\n    FROM cohort_users GROUP BY channel, cohort_month\n    UNION ALL\n    SELECT 'Device', device, cohort_month, COUNT(*)\n    FROM cohort_users GROUP BY device, cohort_month\n    UNION ALL\n    SELECT 'Channel \u00d7 Device', channel || ' \u00b7 ' || device, cohort_month, COUNT(*)\n    FROM cohort_users GROUP BY channel, device, cohort_month\n),\nretained AS (\n    SELECT segment_type, segment, cohort_month, month_number, COUNT(DISTINCT user_id) AS retained_users\n    FROM segments\n    GROUP BY segment_type, segment, cohort_month, month_number\n)\nSELECT\n    s.segment_type,\n    s.segment,\n    s.cohort_month,\n    s.cohort_size,\n    month_series.month_number AS month_number,\n    COALESCE(r.retained_users, 0) AS retained_users,\n    COALESCE(r.retained_users, 0)::DOUBLE / NULLIF(s.cohort_size, 0) AS retention_rate\nFROM cohort_sizes s\nCROSS JOIN UNNEST(GENERATE_SERIES(0, 5)) AS month_series(month_number)\nLEFT JOIN retained r\n    ON r.segment_type = s.segment_type\n   AND r.segment = s.segment\n   AND r.cohort_month = s.cohort_month\n   AND r.month_number = month_series.month_number\nWHERE month_series.month_number <= DATE_DIFF('month', s.cohort_month, DATE '2025-12-01')\nORDER BY s.segment_type, s.segment, s.cohort_month, month_series.month_number;",
+    "ab_test": "CREATE OR REPLACE TABLE experiment_users AS\nSELECT\n    user_id,\n    channel,\n    device,\n    experiment_group,\n    trial_started,\n    trial_mature_30d,\n    paid_within_30d,\n    paid,\n    paid_mature_30d,\n    churned_30d,\n    activated\nFROM user_metrics;\n\nSELECT\n    experiment_group,\n    COUNT(*) AS users,\n    COUNT(*) FILTER (WHERE trial_started) AS trial_starts,\n    COUNT(*) FILTER (WHERE paid) AS paid_users,\n    COUNT(*) FILTER (WHERE churned_30d) AS churned_30d_users\nFROM experiment_users\nGROUP BY experiment_group\nORDER BY experiment_group;"
+  }
+}
